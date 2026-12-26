@@ -27,15 +27,14 @@ Las siguientes variables clave se analizaron para entender el mercado de Airbnb 
 ## Estructura del Repositorio
 
 - **Análisis de Airbnb Santiago - Versión Optimizada.ipynb**: Notebook con el análisis completo.
-- **assets/profitability_analysis_updated.csv**: Datos de rentabilidad para 22 barrios (precios, ocupación, ingresos, ratings imputados).
+- **assets/profitability_analysis.csv**: Datos de rentabilidad para 22 barrios (precios, ocupación, ingresos, ratings imputados).
 - **assets/correlation_matrix.csv**: Matriz de correlaciones entre métricas clave.
-- **assets/santiago_airbnb_analysis_updated.html**: Mapa interactivo con capa de calor y marcadores.
+- **assets/santiago_airbnb_analysis.html**: Mapa interactivo con capa de calor y marcadores.
 - **Imágenes en assets/**:
   - dashboard_airbnb_santiago.png: Dashboard de visualizaciones exploratorias.
   - profitability_bar_revenue_santiago.png: Top 10 barrios por ingresos anuales netos.
   - profitability_bar_occupancy_santiago.png: Top 10 barrios por tasa de ocupación.
   - correlation_heatmap_santiago.png: Heatmap de correlaciones.
-  - rating_distribution.png: Histograma de ratings promedio por barrio.
   - heatmap_looker_santiago.png: Captura del mapa de calor en Looker Studio.
 - **listings_clean.csv**: Dataset original (opcional, no incluido si es grande; descárgalo desde fuente externa si es necesario).
 
@@ -50,7 +49,7 @@ Las siguientes variables clave se analizaron para entender el mercado de Airbnb 
 
 1. Clona el repositorio:
    ```
-   git clone https://github.com/tu-usuario/airbnb-santiago-analysis.git
+   git clone https://github.com/cbenaventte/airbnb-santiago-analysis.git
    cd airbnb-santiago-analysis
    ```
 
@@ -66,7 +65,7 @@ Las siguientes variables clave se analizaron para entender el mercado de Airbnb 
 
 4. Ejecuta las celdas en orden. Asegúrate de tener listings_clean.csv en el directorio raíz si no está incluido.
 
-5. Explora el mapa interactivo (assets/santiago_airbnb_analysis_updated.html) y el mapa de calor en Looker Studio.
+5. Explora el mapa interactivo (assets/santiago_airbnb_analysis.html) y el mapa de calor en Looker Studio.
 
 ## Notas
 
